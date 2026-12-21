@@ -1,7 +1,7 @@
 {
   "version": "4.5",
   "aplicacion": "Control de Avance de Obra - Corte y Sello de Juntas",
-  "fechaGuardado": "2026-11-17T14:40:56.418Z",
+  "fechaGuardado": "2026-12-21T22:04:55.371Z",
   "obra": {
     "nombre": "Oruro-Challapata",
     "progIniGlobal": "235+266",
@@ -161,6 +161,28 @@
       "litros": 2.8800000000000003,
       "longAcum": 226.5,
       "montoAcum": 5184.585
+    },
+    {
+      "num": 5,
+      "progIni": 250584,
+      "progFin": 250899,
+      "dist": 315,
+      "sellador": "Vulkem 45SSL",
+      "losaTipo": "Losa tipo B [8.5 metros]",
+      "ancho": 8.5,
+      "via": "DERECHA",
+      "obs": "PC",
+      "fecha": "2026-12-21",
+      "longTransv": 892.5,
+      "longLong": 945,
+      "longTotal": 1837.5,
+      "nTransv": 3,
+      "nLong": 3,
+      "monto": 42060.375,
+      "m3": 0.055125,
+      "litros": 55.125,
+      "longAcum": 2064,
+      "montoAcum": 47244.96
     }
   ]
 }
