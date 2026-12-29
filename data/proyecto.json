@@ -1,7 +1,7 @@
 {
   "version": "4.5",
   "aplicacion": "Control de Avance de Obra - Corte y Sello de Juntas",
-  "fechaGuardado": "2026-12-28T22:36:26.464Z",
+  "fechaGuardado": "2026-12-29T22:38:54.570Z",
   "obra": {
     "nombre": "Oruro-Challapata",
     "progIniGlobal": "235+266",
@@ -271,6 +271,5 @@
       "litros": 53.010000000000005,
       "longAcum": 7095,
       "montoAcum": 162404.55
-    }
-  ]
-}
+    },
+    
