@@ -272,4 +272,27 @@
       "longAcum": 7095,
       "montoAcum": 162404.55
     },
-    
+    {
+      "num": 10,
+      "progIni": 249948,
+      "progFin": 250149,
+      "dist": 201,
+      "sellador": "Vulkem 45SSL",
+      "losaTipo": "Losa tipo B [8.5 metros]",
+      "ancho": 8.5,
+      "via": "DERECHA",
+      "obs": "PC",
+      "fecha": "2026-12-29",
+      "longTransv": 586.5,
+      "longLong": 603,
+      "longTotal": 1189.5,
+      "nTransv": 3,
+      "nLong": 3,
+      "monto": 27227.655000000002,
+      "m3": 0.07137,
+      "litros": 71.37,
+      "longAcum": 8284.5,
+      "montoAcum": 189632.205
+    }
+  ]
+}
